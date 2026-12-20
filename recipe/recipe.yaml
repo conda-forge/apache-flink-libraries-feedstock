@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.3.1"
+  version: "2.4.0"
 
 package:
   name: apache-flink-libraries
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/a/apache-flink-libraries/apache_flink_libraries-${{ version }}.tar.gz
-    sha256: b2d110856cfa144f1dd936e42725e3d9734dce19e4c7122a4e9620f571f636ca
+    sha256: ed98a5c73f55fc82652edca13116fbe972c6403597ab0c70f023573b8e8eb38b
 
 
 build:
